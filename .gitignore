@@ -1,0 +1,16 @@
+
+# Large datasets
+data/*.csv
+
+# Trained models
+notebooks/*.pkl
+
+# Network packet captures
+*.pcapng
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/

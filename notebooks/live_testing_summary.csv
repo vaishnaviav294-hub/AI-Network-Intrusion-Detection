@@ -1,0 +1,6 @@
+Test,Flows Analysed,Result
+Validation dataset,464239,99.9625% accuracy
+Normal Wi-Fi capture,39,39 Normal
+Dashboard capture,45,45 Normal
+Localhost capture,1,1 Normal
+Local connection test,42,42 Normal
