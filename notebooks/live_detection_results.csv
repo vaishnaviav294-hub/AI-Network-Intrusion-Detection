@@ -1,2 +1,9 @@
-L4_SRC_PORT,L4_DST_PORT,PROTOCOL,Predicted Traffic,Behavior Alert,Confidence (%)
-0,0,58,Normal,None,100.0
+Source Port,Destination Port,Protocol,SOURCE_IP,DESTINATION_IP,Predicted Traffic,Detection Method,Confidence (%),Timestamp
+0,0,0,fe80::427c:2559:29fc:a7b5,ff02::16,Normal,ML Model,100.0,
+0,0,2,192.168.56.1,224.0.0.22,Normal,ML Model,99.0,
+55683,5355,17,192.168.56.1,224.0.0.252,Normal,ML Model,100.0,
+59570,5355,17,192.168.56.1,224.0.0.252,Normal,ML Model,100.0,
+55683,5355,17,fe80::427c:2559:29fc:a7b5,ff02::1:3,Normal,ML Model,100.0,
+59570,5355,17,fe80::427c:2559:29fc:a7b5,ff02::1:3,Normal,ML Model,100.0,
+0,0,58,fe80::427c:2559:29fc:a7b5,ff02::1:ffb1:a8a8,Normal,ML Model,100.0,
+53596,23,6,Dataset Replay,N/A,Malware,Malware Model Test (Dataset Replay),100.0,2026-12-03 13:15:09
